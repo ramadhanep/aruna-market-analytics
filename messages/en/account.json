@@ -11,7 +11,6 @@
     "offline": "Offline",
     "signInPrompt": "Sign in to sync your watchlist and portfolio securely.",
     "continueWithGoogle": "Continue with Google",
-    "continueWithEmail": "Continue with email",
     "errSignIn": "Unable to start Google sign-in. Please try again.",
     "errProvider": "Provider credentials are missing. Add them to your environment to enable sign-in.",
     "appearance": "Appearance",

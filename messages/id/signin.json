@@ -3,6 +3,7 @@
     "welcomeBack": "Selamat datang kembali",
     "signInToContinue": "Masuk untuk melanjutkan",
     "signInWithGoogle": "Masuk dengan Google",
+    "emailMaintenance": "Login dengan email dan pendaftaran sedang dalam pemeliharaan. Gunakan Google untuk masuk sementara ini.",
     "errSignIn": "Gagal memulai login Google. Silakan coba lagi.",
     "errProvider": "Kredensial provider tidak ada. Tambahkan untuk mengaktifkan login.",
     "providerWarning": "Kredensial provider belum dikonfigurasi. Sinkronisasi jarak jauh akan dinonaktifkan sampai ditambahkan.",

@@ -3,6 +3,7 @@
     "welcomeBack": "Welcome back",
     "signInToContinue": "Sign in to continue",
     "signInWithGoogle": "Sign in with Google",
+    "emailMaintenance": "Email sign-in and sign-up are under maintenance. Please sign in with Google for now.",
     "errSignIn": "Unable to start Google sign-in. Please try again.",
     "errProvider": "Provider credentials are missing. Add them to enable sign-in.",
     "providerWarning": "Provider credentials are not configured. Remote sync will be disabled until you add them.",
